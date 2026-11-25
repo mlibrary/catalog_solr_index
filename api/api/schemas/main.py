@@ -76,6 +76,7 @@ class Record(BaseModel):
     copy_specific_note: list[PairedTextField] = []
     references: list[PairedTextField] = []
     copyright_status_information: list[PairedTextField] = []
+    medium_of_performance: list[TextField] = []
     note: list[PairedTextField] = []
     arrangement: list[PairedTextField] = []
     copyright: list[PairedTextField] = []
