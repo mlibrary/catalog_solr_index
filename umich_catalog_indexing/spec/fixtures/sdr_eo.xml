@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<collection>
+  <record>
+    <leader>01404nam a22003851a 4500</leader>
+    <controlfield tag="005">20241218082124.0</controlfield>
+    <controlfield tag="008">890130s1988    nyua     b    001 0 eng  </controlfield>
+    <controlfield tag="001">990009505420106381</controlfield>
+    <datafield tag="010" ind1=" " ind2=" ">
+      <subfield code="a">   88002558 </subfield>
+    </datafield>
+    <datafield tag="020" ind1=" " ind2=" ">
+      <subfield code="a">0879693088</subfield>
+    </datafield>
+    <datafield tag="035" ind1=" " ind2=" ">
+      <subfield code="a">(MiU)000950542MIU01</subfield>
+    </datafield>
+    <datafield tag="035" ind1=" " ind2=" ">
+      <subfield code="a">(RLIN)MIUG89-B2906</subfield>
+    </datafield>
+    <datafield tag="035" ind1=" " ind2=" ">
+      <subfield code="a">(OCoLC)ocm17413231</subfield>
+    </datafield>
+    <datafield tag="040" ind1=" " ind2=" ">
+      <subfield code="d">CSt</subfield>
+      <subfield code="d">UtOrBLW</subfield>
+    </datafield>
+    <datafield tag="050" ind1="0" ind2="4">
+      <subfield code="a">QP624</subfield>
+      <subfield code="b">.E94 1988</subfield>
+    </datafield>
+    <datafield tag="082" ind1="0" ind2=" ">
+      <subfield code="a">574.87/3282</subfield>
+      <subfield code="2">19</subfield>
+    </datafield>
+    <datafield tag="245" ind1="0" ind2="0">
+      <subfield code="a">Eukaryotic DNA replication /</subfield>
+      <subfield code="c">edited by Thomas Kelly, Bruce Stillman.</subfield>
+    </datafield>
+    <datafield tag="260" ind1=" " ind2=" ">
+      <subfield code="a">Cold Spring Harbor, N.Y. :</subfield>
+      <subfield code="b">Cold Spring Harbor Laboratory,</subfield>
+      <subfield code="c">1988.</subfield>
+    </datafield>
+    <datafield tag="300" ind1=" " ind2=" ">
+      <subfield code="a">xix, 489 p. :</subfield>
+      <subfield code="b">ill. ;</subfield>
+      <subfield code="c">28 cm.</subfield>
+    </datafield>
+    <datafield tag="336" ind1=" " ind2=" ">
+      <subfield code="a">text</subfield>
+      <subfield code="b">txt</subfield>
+      <subfield code="2">rdacontent</subfield>
+    </datafield>
+    <datafield tag="337" ind1=" " ind2=" ">
+      <subfield code="a">unmediated</subfield>
+      <subfield code="b">n</subfield>
+      <subfield code="2">rdamedia</subfield>
+    </datafield>
+    <datafield tag="338" ind1=" " ind2=" ">
+      <subfield code="a">volume</subfield>
+      <subfield code="b">nc</subfield>
+      <subfield code="2">rdacarrier</subfield>
+    </datafield>
+    <datafield tag="490" ind1="1" ind2=" ">
+      <subfield code="a">Cancer cells ;</subfield>
+      <subfield code="v">6</subfield>
+    </datafield>
+    <datafield tag="504" ind1=" " ind2=" ">
+      <subfield code="a">Includes bibliographies and indexes.</subfield>
+    </datafield>
+    <datafield tag="650" ind1=" " ind2="0">
+      <subfield code="a">DNA</subfield>
+      <subfield code="x">Synthesis.</subfield>
+      <subfield code="0">http://id.loc.gov/authorities/subjects/sh85037010</subfield>
+    </datafield>
+    <datafield tag="650" ind1=" " ind2="0">
+      <subfield code="a">DNA viruses</subfield>
+      <subfield code="x">Replication.</subfield>
+      <subfield code="0">http://id.loc.gov/authorities/subjects/sh85143841</subfield>
+    </datafield>
+    <datafield tag="650" ind1=" " ind2="0">
+      <subfield code="a">Eukaryotic cells.</subfield>
+      <subfield code="0">http://id.loc.gov/authorities/subjects/sh85045546</subfield>
+    </datafield>
+    <datafield tag="700" ind1="1" ind2=" ">
+      <subfield code="a">Kelly, Thomas J.,</subfield>
+      <subfield code="d">1941-</subfield>
+      <subfield code="0">http://id.loc.gov/authorities/names/n86124106</subfield>
+      <subfield code="1">http://id.loc.gov/rwo/agents/n86124106</subfield>
+      <subfield code="0">http://viaf.org/viaf/109728916</subfield>
+    </datafield>
+    <datafield tag="700" ind1="1" ind2=" ">
+      <subfield code="a">Stillman, Bruce.</subfield>
+      <subfield code="0">http://id.loc.gov/authorities/names/n87918278</subfield>
+      <subfield code="0">http://viaf.org/viaf/71451979</subfield>
+    </datafield>
+    <datafield tag="830" ind1=" " ind2="0">
+      <subfield code="a">Cancer cells ;</subfield>
+      <subfield code="v">6.</subfield>
+      <subfield code="0">http://id.loc.gov/authorities/names/n83731029</subfield>
+    </datafield>
+    <datafield tag="908" ind1=" " ind2=" ">
+      <subfield code="a">AuthComplete 2024-12-17</subfield>
+    </datafield>
+    <datafield tag="958" ind1=" " ind2=" ">
+      <subfield code="a">MiU</subfield>
+    </datafield>
+    <datafield tag="959" ind1=" " ind2=" ">
+      <subfield code="a">(notis)ULAEA8646</subfield>
+    </datafield>
+    <datafield tag="995" ind1=" " ind2=" ">
+      <subfield code="a">20</subfield>
+    </datafield>
+    <datafield tag="998" ind1=" " ind2=" ">
+      <subfield code="c">AUT</subfield>
+      <subfield code="s">9110</subfield>
+    </datafield>
+    <datafield tag="BIB" ind1=" " ind2=" ">
+      <subfield code="u">2025-01-02 06:09:02 US/Eastern</subfield>
+      <subfield code="c">2021-06-21 07:47:34 US/Eastern</subfield>
+      <subfield code="s">false</subfield>
+    </datafield>
+    <datafield tag="852" ind1="0" ind2=" ">
+      <subfield code="b">SHAP</subfield>
+      <subfield code="a">MiU</subfield>
+      <subfield code="c">SCI</subfield>
+      <subfield code="h">QH 605 .C691 v.6</subfield>
+      <subfield code="8">22796220070006381</subfield>
+    </datafield>
+    <datafield tag="852" ind1="0" ind2=" ">
+      <subfield code="b">SDR</subfield>
+      <subfield code="a">MiU</subfield>
+      <subfield code="c">EO</subfield>
+      <subfield code="h"> QH 605 .C691 v.6 </subfield>
+      <subfield code="8">22796220090006381</subfield>
+    </datafield>
+    <datafield tag="974" ind1=" " ind2=" ">
+      <subfield code="8">22796220090006381</subfield>
+      <subfield code="f">1</subfield>
+      <subfield code="c">EO</subfield>
+      <subfield code="m">BOOK</subfield>
+      <subfield code="a">B4144135</subfield>
+      <subfield code="e">EO</subfield>
+      <subfield code="u">mdp.39015013217065 ic 20201114</subfield>
+      <subfield code="7">23796220080006381</subfield>
+      <subfield code="r">1989-10-05 06:59:00 US/Eastern</subfield>
+      <subfield code="h">QH 605 .C691 v.6</subfield>
+      <subfield code="d">SDR</subfield>
+      <subfield code="b">SDR</subfield>
+    </datafield>
+    <datafield tag="974" ind1=" " ind2=" ">
+      <subfield code="8">22796220070006381</subfield>
+      <subfield code="f">1</subfield>
+      <subfield code="c">SCI</subfield>
+      <subfield code="m">BOOK</subfield>
+      <subfield code="a">39015013591188</subfield>
+      <subfield code="e">SCI</subfield>
+      <subfield code="7">23796220060006381</subfield>
+      <subfield code="r">1990-06-22 06:59:00 US/Eastern</subfield>
+      <subfield code="h">QH 605 .C691 v.6</subfield>
+      <subfield code="d">SHAP</subfield>
+      <subfield code="b">SHAP</subfield>
+    </datafield>
+  </record>
+</collection>

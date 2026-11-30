@@ -150,7 +150,12 @@ module Traject
       end
 
       def physical_items
-        @record.find_all { |f| f.tag == "974" }
+        @physical_items ||= @record.find_all { |f| f.tag == "974" && includable_item?(f) }
+      end
+
+      def includable_item?(field)
+        lib_loc = "#{field["b"]} #{field["c"]}"
+        lib_loc != "SDR EO"
       end
 
       def physical_holding_ids
