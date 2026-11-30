@@ -42,7 +42,7 @@ def serialize(my_list: list):
 
 
 class TestRecord:
-    fields = [
+    fields = (
         "format",
         "language",
         "isbn",
@@ -51,7 +51,7 @@ class TestRecord:
         "lc_subjects",
         "academic_discipline",
         "availability",
-    ]
+    )
 
     @pytest.mark.parametrize("field", fields)
     def test_fields_success(self, field, solr_bib, api_output):
@@ -1112,6 +1112,47 @@ class TestMARC:
             elements={"text": a_to_z_str},
         )
         assert serialize(subject.copyright_status_information) == expected
+
+    #########################
+    # medium of performance #
+    #########################
+
+    def test_medium_of_performance(self):
+        record = pymarc.record.Record()
+        subfields = []
+        subfield_data = (
+            ("b", "crumhorn"),
+            ("n", "1"),
+            ("a", "flute"),
+            ("n", "1"),
+            ("a", "flute"),
+            ("n", "1"),
+            ("d", "piccolo"),
+            ("n", "1"),
+            ("p", "hurdy gurdy"),
+            ("n", "2"),
+            ("a", "chamber orchestra"),
+            ("e", "2"),
+            ("s", "24"),
+        )
+        subfields = [
+            pymarc.Subfield(code=sf_entry[0], value=sf_entry[1])
+            for sf_entry in subfield_data
+        ]
+        field = pymarc.Field(
+            tag="382", indicators=pymarc.Indicators(0, 1), subfields=subfields
+        )
+        record.add_field(field)
+        subject = MARC(record)
+
+        expected = [
+            {
+                "text": "crumhorn (1); flute (1); flute (1); piccolo (1); hurdy gurdy (2); chamber orchestra (2). Total performers: 24.",
+                "tag": "382",
+            }
+        ]
+
+        assert subject.medium_of_performance == expected
 
     ########
     # note #

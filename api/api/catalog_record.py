@@ -499,6 +499,35 @@ class MARC:
         return self.processor.generate_paired_fields((ruleset,))
 
     @property
+    def medium_of_performance(self):
+        result = []
+
+        for field in self.record.get_fields("382"):
+            instruments = []
+            number_of_performers = ""
+            instrument_text = ""
+            for sf in field.subfields:
+                if sf.code in ("a", "b", "d", "p"):
+                    # a => Medium of Performance
+                    # b => Soloist
+                    # d => Doubling instrument
+                    # p => Alternative medium of performance
+                    instruments.append(sf.value)
+                elif sf.code in ("n", "e", "v"):
+                    # n => Number of performers of same medium
+                    # e => Number of ensembles of same type
+                    # v => Note
+                    instruments[-1] = f"{instruments[-1]} ({sf.value})"
+                elif sf.code == "s":
+                    number_of_performers = f"Total performers: {sf.value}."
+
+            if instruments:
+                instrument_text = "; ".join(instruments) + "."
+            text = f"{instrument_text} {number_of_performers}".strip()
+            result.append({"text": text, "tag": "382"})
+        return result
+
+    @property
     def note(self):
         ruleset = FieldRuleset(
             tags=[
