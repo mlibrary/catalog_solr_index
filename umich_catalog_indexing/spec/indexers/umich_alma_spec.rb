@@ -6,6 +6,9 @@ describe "umich_alma" do
   let(:arborist) do
     get_record("./spec/fixtures/arborist.xml")
   end
+  let(:sdr_eo) do
+    get_record("./spec/fixtures/sdr_eo.xml")
+  end
   let(:zephir_record) do
     file = JSON.parse(fixture("zephir_record.json"))
     MARC::Record.new_from_hash(file)
@@ -188,5 +191,10 @@ describe "umich_alma" do
     @record = e_science
     hol = JSON.parse(subject["hol"].first)
     expect(hol[1]["collection_name"]).to eq("Single Journals")
+  end
+  it "does not include SDR EO holding" do
+    @record = sdr_eo
+    hol = JSON.parse(subject["hol"].first)
+    expect(hol.count).to eq(1)
   end
 end
